@@ -1,0 +1,610 @@
+source,make,model,year,mileage_km,engine_cc,fuel,transmission,body_type,price_jpy,extract_date
+SBT Japan,Toyota,Vitz,2018,92692,1300,Petrol,Manual,Sedan,683734,2026-06-03
+SBT Japan,Toyota,Vitz,2018,88874,1300,Petrol,CVT,Sedan,756850,2026-06-03
+SBT Japan,Toyota,Vitz,2018,93623,1300,Petrol,Automatic,SUV,610568,2026-06-03
+SBT Japan,Toyota,Vitz,2019,84270,1300,Hybrid,Automatic,Sedan,707479,2026-06-03
+CarFromJapan,Toyota,Vitz,2019,73909,1300,Petrol,Manual,Hatchback,771213,2026-06-03
+BE FORWARD,Toyota,Vitz,2019,75523,1300,Hybrid,Automatic,SUV,705304,2026-06-03
+CarFromJapan,Toyota,Vitz,2020,71659,1300,Petrol,Manual,Wagon,813011,2026-06-03
+SBT Japan,Toyota,Vitz,2020,65515,1300,Petrol,CVT,Wagon,829472,2026-06-03
+SBT Japan,Toyota,Vitz,2020,58737,1300,Petrol,CVT,SUV,721713,2026-06-03
+BE FORWARD,Toyota,Vitz,2021,56661,1300,Petrol,Automatic,SUV,810715,2026-06-03
+SBT Japan,Toyota,Vitz,2021,47191,1300,Petrol,CVT,Hatchback,787146,2026-06-03
+SBT Japan,Toyota,Vitz,2021,64076,1300,Diesel,Manual,Hatchback,683755,2026-06-03
+SBT Japan,Toyota,Vitz,2022,35700,1300,Hybrid,Automatic,Sedan,691474,2026-06-03
+CarFromJapan,Toyota,Vitz,2022,52768,1300,Petrol,Automatic,SUV,712134,2026-06-03
+CarFromJapan,Toyota,Vitz,2022,42061,1300,Petrol,Manual,Sedan,662417,2026-06-03
+SBT Japan,Toyota,Vitz,2023,30549,1300,Diesel,Manual,Sedan,766124,2026-06-03
+SBT Japan,Toyota,Vitz,2023,26109,1300,Hybrid,Manual,Hatchback,826559,2026-06-03
+CarFromJapan,Toyota,Vitz,2023,39662,1300,Petrol,Automatic,SUV,760291,2026-06-03
+BE FORWARD,Toyota,Vitz,2024,19766,1300,Hybrid,CVT,Sedan,816337,2026-06-03
+SBT Japan,Toyota,Vitz,2024,25371,1300,Petrol,Automatic,SUV,901998,2026-06-03
+CarFromJapan,Toyota,Vitz,2024,20738,1300,Petrol,Manual,Wagon,748396,2026-06-03
+SBT Japan,Toyota,Fielder,2018,88370,1500,Diesel,Automatic,Wagon,917584,2026-06-03
+BE FORWARD,Toyota,Fielder,2018,76090,1500,Petrol,Automatic,SUV,916037,2026-06-03
+BE FORWARD,Toyota,Fielder,2018,86905,1500,Diesel,CVT,Wagon,885008,2026-06-03
+BE FORWARD,Toyota,Fielder,2019,77736,1500,Petrol,Manual,Sedan,1004314,2026-06-03
+CarFromJapan,Toyota,Fielder,2019,84495,1500,Petrol,CVT,Sedan,1071055,2026-06-03
+BE FORWARD,Toyota,Fielder,2019,77982,1500,Hybrid,CVT,SUV,868852,2026-06-03
+CarFromJapan,Toyota,Fielder,2020,62582,1500,Petrol,Automatic,Wagon,855450,2026-06-03
+BE FORWARD,Toyota,Fielder,2020,68836,1500,Hybrid,Manual,Wagon,947532,2026-06-03
+BE FORWARD,Toyota,Fielder,2020,57661,1500,Petrol,Manual,Sedan,999941,2026-06-03
+CarFromJapan,Toyota,Fielder,2021,48172,1500,Petrol,Manual,SUV,1070186,2026-06-03
+CarFromJapan,Toyota,Fielder,2021,57971,1500,Petrol,Automatic,Hatchback,858452,2026-06-03
+BE FORWARD,Toyota,Fielder,2021,53506,1500,Petrol,CVT,Hatchback,1087636,2026-06-03
+BE FORWARD,Toyota,Fielder,2022,50553,1500,Petrol,Manual,Hatchback,825687,2026-06-03
+CarFromJapan,Toyota,Fielder,2022,44206,1500,Petrol,Manual,Hatchback,1098718,2026-06-03
+BE FORWARD,Toyota,Fielder,2022,40250,1500,Diesel,CVT,SUV,1162478,2026-06-03
+CarFromJapan,Toyota,Fielder,2023,34055,1500,Hybrid,CVT,SUV,1047858,2026-06-03
+CarFromJapan,Toyota,Fielder,2023,32295,1500,Hybrid,CVT,SUV,1100790,2026-06-03
+CarFromJapan,Toyota,Fielder,2023,28571,1500,Petrol,Manual,SUV,1299111,2026-06-03
+CarFromJapan,Toyota,Fielder,2024,15501,1500,Diesel,CVT,Hatchback,1111597,2026-06-03
+BE FORWARD,Toyota,Fielder,2024,32656,1500,Petrol,Manual,Wagon,840184,2026-06-03
+BE FORWARD,Toyota,Fielder,2024,29936,1500,Petrol,CVT,Wagon,1145889,2026-06-03
+BE FORWARD,Toyota,Axio,2018,83495,1500,Petrol,Automatic,Hatchback,841179,2026-06-03
+CarFromJapan,Toyota,Axio,2018,93734,1500,Hybrid,Automatic,Hatchback,1135123,2026-06-03
+SBT Japan,Toyota,Axio,2018,81535,1500,Diesel,Manual,Wagon,922838,2026-06-03
+SBT Japan,Toyota,Axio,2019,82226,1500,Hybrid,CVT,Hatchback,1068209,2026-06-03
+SBT Japan,Toyota,Axio,2019,81005,1500,Diesel,CVT,Sedan,937240,2026-06-03
+CarFromJapan,Toyota,Axio,2019,69681,1500,Petrol,CVT,Hatchback,1005681,2026-06-03
+BE FORWARD,Toyota,Axio,2020,72836,1500,Petrol,Manual,SUV,1060289,2026-06-03
+BE FORWARD,Toyota,Axio,2020,56592,1500,Diesel,Manual,SUV,1329408,2026-06-03
+BE FORWARD,Toyota,Axio,2020,67377,1500,Petrol,CVT,SUV,1269420,2026-06-03
+BE FORWARD,Toyota,Axio,2021,58641,1500,Diesel,Automatic,Hatchback,1311581,2026-06-03
+BE FORWARD,Toyota,Axio,2021,46251,1500,Diesel,Automatic,Wagon,1013041,2026-06-03
+CarFromJapan,Toyota,Axio,2021,53948,1500,Hybrid,Manual,Hatchback,1191881,2026-06-03
+SBT Japan,Toyota,Axio,2022,49418,1500,Petrol,Manual,Wagon,964575,2026-06-03
+CarFromJapan,Toyota,Axio,2022,40840,1500,Petrol,Manual,Wagon,1026633,2026-06-03
+SBT Japan,Toyota,Axio,2022,42165,1500,Hybrid,Automatic,SUV,1327013,2026-06-03
+BE FORWARD,Toyota,Axio,2023,36774,1500,Hybrid,Manual,SUV,1210979,2026-06-03
+SBT Japan,Toyota,Axio,2023,39533,1500,Hybrid,Automatic,Wagon,961855,2026-06-03
+BE FORWARD,Toyota,Axio,2023,25521,1500,Hybrid,CVT,Hatchback,1013549,2026-06-03
+BE FORWARD,Toyota,Axio,2024,15901,1500,Petrol,Automatic,Hatchback,1304028,2026-06-03
+SBT Japan,Toyota,Axio,2024,21794,1500,Petrol,CVT,Hatchback,1073629,2026-06-03
+CarFromJapan,Toyota,Axio,2024,24511,1500,Petrol,CVT,Sedan,1247590,2026-06-03
+CarFromJapan,Toyota,Premio,2018,77657,1800,Petrol,Automatic,Sedan,1250275,2026-06-03
+SBT Japan,Toyota,Premio,2018,91399,1800,Hybrid,Automatic,SUV,1353041,2026-06-03
+SBT Japan,Toyota,Premio,2018,81139,1800,Petrol,Automatic,SUV,1420186,2026-06-03
+SBT Japan,Toyota,Premio,2019,65426,1800,Petrol,CVT,Wagon,1327637,2026-06-03
+BE FORWARD,Toyota,Premio,2019,68318,1800,Petrol,CVT,Sedan,1698001,2026-06-03
+BE FORWARD,Toyota,Premio,2019,67977,1800,Petrol,Manual,Sedan,1662845,2026-06-03
+SBT Japan,Toyota,Premio,2020,68686,1800,Hybrid,Automatic,SUV,1525724,2026-06-03
+SBT Japan,Toyota,Premio,2020,65733,1800,Petrol,Automatic,Hatchback,1390366,2026-06-03
+CarFromJapan,Toyota,Premio,2020,67819,1800,Petrol,Manual,Wagon,1577708,2026-06-03
+CarFromJapan,Toyota,Premio,2021,52359,1800,Hybrid,Manual,SUV,1245170,2026-06-03
+BE FORWARD,Toyota,Premio,2021,46687,1800,Petrol,CVT,Hatchback,1799390,2026-06-03
+BE FORWARD,Toyota,Premio,2021,58618,1800,Petrol,CVT,Wagon,1298070,2026-06-03
+SBT Japan,Toyota,Premio,2022,49226,1800,Diesel,Manual,SUV,1497336,2026-06-03
+CarFromJapan,Toyota,Premio,2022,48272,1800,Petrol,Manual,SUV,1452779,2026-06-03
+CarFromJapan,Toyota,Premio,2022,42929,1800,Petrol,CVT,Hatchback,1769843,2026-06-03
+BE FORWARD,Toyota,Premio,2023,28644,1800,Petrol,Manual,Sedan,1662131,2026-06-03
+CarFromJapan,Toyota,Premio,2023,32270,1800,Diesel,CVT,SUV,1512900,2026-06-03
+SBT Japan,Toyota,Premio,2023,31365,1800,Diesel,CVT,SUV,1344781,2026-06-03
+SBT Japan,Toyota,Premio,2024,23186,1800,Petrol,CVT,SUV,1864575,2026-06-03
+SBT Japan,Toyota,Premio,2024,21036,1800,Petrol,Manual,SUV,1969467,2026-06-03
+BE FORWARD,Toyota,Premio,2024,17061,1800,Diesel,Automatic,SUV,1643774,2026-06-03
+BE FORWARD,Toyota,Corolla,2018,88244,1800,Petrol,Automatic,Hatchback,1402417,2026-06-03
+BE FORWARD,Toyota,Corolla,2018,78195,1800,Petrol,Manual,SUV,1008254,2026-06-03
+BE FORWARD,Toyota,Corolla,2018,82973,1800,Petrol,Automatic,SUV,1137847,2026-06-03
+SBT Japan,Toyota,Corolla,2019,80945,1800,Petrol,Manual,Sedan,959107,2026-06-03
+SBT Japan,Toyota,Corolla,2019,65098,1800,Petrol,CVT,Hatchback,1539029,2026-06-03
+BE FORWARD,Toyota,Corolla,2019,79881,1800,Petrol,Manual,Sedan,1566565,2026-06-03
+CarFromJapan,Toyota,Corolla,2020,62781,1800,Petrol,CVT,Wagon,1173156,2026-06-03
+SBT Japan,Toyota,Corolla,2020,71686,1800,Diesel,Manual,Sedan,1454869,2026-06-03
+BE FORWARD,Toyota,Corolla,2020,58878,1800,Hybrid,Automatic,Wagon,1333562,2026-06-03
+BE FORWARD,Toyota,Corolla,2021,48542,1800,Petrol,CVT,Hatchback,1034449,2026-06-03
+CarFromJapan,Toyota,Corolla,2021,50351,1800,Petrol,Manual,SUV,1549726,2026-06-03
+SBT Japan,Toyota,Corolla,2021,55871,1800,Petrol,Automatic,Wagon,1273063,2026-06-03
+BE FORWARD,Toyota,Corolla,2022,46334,1800,Petrol,Manual,SUV,1131960,2026-06-03
+CarFromJapan,Toyota,Corolla,2022,40087,1800,Diesel,Automatic,Sedan,1334172,2026-06-03
+BE FORWARD,Toyota,Corolla,2022,47962,1800,Petrol,Manual,Hatchback,1332740,2026-06-03
+BE FORWARD,Toyota,Corolla,2023,43089,1800,Hybrid,Automatic,Wagon,1511137,2026-06-03
+CarFromJapan,Toyota,Corolla,2023,37474,1800,Petrol,CVT,Hatchback,1012201,2026-06-03
+SBT Japan,Toyota,Corolla,2023,30424,1800,Hybrid,Manual,Hatchback,1019738,2026-06-03
+CarFromJapan,Toyota,Corolla,2024,33457,1800,Petrol,Manual,SUV,1034938,2026-06-03
+CarFromJapan,Toyota,Corolla,2024,24161,1800,Petrol,Automatic,SUV,1371857,2026-06-03
+CarFromJapan,Toyota,Corolla,2024,22542,1800,Petrol,Manual,Sedan,1755879,2026-06-03
+CarFromJapan,Toyota,Harrier,2018,89459,2400,Petrol,CVT,SUV,2292998,2026-06-03
+CarFromJapan,Toyota,Harrier,2018,75056,2400,Diesel,Manual,Wagon,3239024,2026-06-03
+BE FORWARD,Toyota,Harrier,2018,76306,2400,Hybrid,CVT,Wagon,3001745,2026-06-03
+CarFromJapan,Toyota,Harrier,2019,82249,2400,Petrol,Manual,Wagon,1801589,2026-06-03
+BE FORWARD,Toyota,Harrier,2019,67074,2400,Petrol,Automatic,SUV,3220286,2026-06-03
+CarFromJapan,Toyota,Harrier,2019,70836,2400,Petrol,CVT,SUV,2145581,2026-06-03
+SBT Japan,Toyota,Harrier,2020,71768,2400,Petrol,Automatic,Sedan,2310280,2026-06-03
+SBT Japan,Toyota,Harrier,2020,57764,2400,Diesel,Automatic,SUV,2284258,2026-06-03
+BE FORWARD,Toyota,Harrier,2020,66951,2400,Petrol,CVT,Hatchback,3142087,2026-06-03
+SBT Japan,Toyota,Harrier,2021,50420,2400,Diesel,Automatic,Sedan,2000730,2026-06-03
+SBT Japan,Toyota,Harrier,2021,55358,2400,Hybrid,Manual,Sedan,3473406,2026-06-03
+SBT Japan,Toyota,Harrier,2021,62242,2400,Petrol,CVT,SUV,2512825,2026-06-03
+SBT Japan,Toyota,Harrier,2022,51039,2400,Petrol,Automatic,Sedan,3489470,2026-06-03
+CarFromJapan,Toyota,Harrier,2022,37400,2400,Petrol,Automatic,SUV,2630784,2026-06-03
+CarFromJapan,Toyota,Harrier,2022,49836,2400,Petrol,CVT,Sedan,2729890,2026-06-03
+BE FORWARD,Toyota,Harrier,2023,31632,2400,Petrol,CVT,Sedan,2334921,2026-06-03
+BE FORWARD,Toyota,Harrier,2023,37396,2400,Petrol,CVT,Hatchback,3236571,2026-06-03
+SBT Japan,Toyota,Harrier,2023,42750,2400,Petrol,Automatic,Hatchback,2425356,2026-06-03
+BE FORWARD,Toyota,Harrier,2024,33398,2400,Petrol,Manual,Wagon,2389233,2026-06-03
+BE FORWARD,Toyota,Harrier,2024,29459,2400,Petrol,Manual,Sedan,3441581,2026-06-03
+CarFromJapan,Toyota,Harrier,2024,33040,2400,Petrol,Manual,Wagon,2795155,2026-06-03
+SBT Japan,Toyota,Land Cruiser,2018,82174,4500,Diesel,Manual,Sedan,5487236,2026-06-03
+SBT Japan,Toyota,Land Cruiser,2018,93040,4500,Diesel,CVT,Sedan,5078701,2026-06-03
+CarFromJapan,Toyota,Land Cruiser,2018,86378,4500,Petrol,Automatic,Wagon,5066831,2026-06-03
+BE FORWARD,Toyota,Land Cruiser,2019,71445,4500,Hybrid,Manual,Hatchback,6320471,2026-06-03
+CarFromJapan,Toyota,Land Cruiser,2019,72177,4500,Hybrid,Automatic,SUV,6079735,2026-06-03
+BE FORWARD,Toyota,Land Cruiser,2019,80254,4500,Petrol,CVT,Wagon,7031082,2026-06-03
+CarFromJapan,Toyota,Land Cruiser,2020,69745,4500,Diesel,Manual,Hatchback,5637507,2026-06-03
+SBT Japan,Toyota,Land Cruiser,2020,64884,4500,Petrol,Automatic,Wagon,7411537,2026-06-03
+CarFromJapan,Toyota,Land Cruiser,2020,65517,4500,Petrol,Manual,Wagon,6050573,2026-06-03
+BE FORWARD,Toyota,Land Cruiser,2021,47607,4500,Diesel,Manual,Hatchback,7732928,2026-06-03
+SBT Japan,Toyota,Land Cruiser,2021,59835,4500,Petrol,CVT,Sedan,5968292,2026-06-03
+SBT Japan,Toyota,Land Cruiser,2021,62757,4500,Petrol,Automatic,Wagon,7943885,2026-06-03
+SBT Japan,Toyota,Land Cruiser,2022,54433,4500,Petrol,CVT,SUV,6046454,2026-06-03
+SBT Japan,Toyota,Land Cruiser,2022,48311,4500,Petrol,Automatic,Sedan,7949511,2026-06-03
+BE FORWARD,Toyota,Land Cruiser,2022,35593,4500,Petrol,Automatic,SUV,5537199,2026-06-03
+BE FORWARD,Toyota,Land Cruiser,2023,29587,4500,Petrol,Automatic,SUV,5829553,2026-06-03
+CarFromJapan,Toyota,Land Cruiser,2023,35016,4500,Hybrid,Automatic,Wagon,7854832,2026-06-03
+SBT Japan,Toyota,Land Cruiser,2023,35147,4500,Diesel,Automatic,SUV,7467249,2026-06-03
+BE FORWARD,Toyota,Land Cruiser,2024,30154,4500,Diesel,Automatic,Wagon,7165622,2026-06-03
+BE FORWARD,Toyota,Land Cruiser,2024,27462,4500,Petrol,Automatic,Sedan,8541298,2026-06-03
+BE FORWARD,Toyota,Land Cruiser,2024,20560,4500,Diesel,CVT,Hatchback,6566269,2026-06-03
+SBT Japan,Honda,Fit,2018,82630,1300,Diesel,CVT,Hatchback,654660,2026-06-03
+BE FORWARD,Honda,Fit,2018,81978,1300,Diesel,Manual,Wagon,806850,2026-06-03
+BE FORWARD,Honda,Fit,2018,87107,1300,Diesel,Automatic,Hatchback,641608,2026-06-03
+BE FORWARD,Honda,Fit,2019,77622,1300,Petrol,Automatic,Wagon,759493,2026-06-03
+BE FORWARD,Honda,Fit,2019,65858,1300,Petrol,CVT,Sedan,665307,2026-06-03
+BE FORWARD,Honda,Fit,2019,71801,1300,Petrol,Automatic,SUV,897118,2026-06-03
+CarFromJapan,Honda,Fit,2020,55542,1300,Petrol,CVT,SUV,755962,2026-06-03
+BE FORWARD,Honda,Fit,2020,70244,1300,Petrol,Manual,SUV,728750,2026-06-03
+SBT Japan,Honda,Fit,2020,59419,1300,Petrol,CVT,Wagon,804054,2026-06-03
+BE FORWARD,Honda,Fit,2021,59964,1300,Hybrid,Automatic,Sedan,824766,2026-06-03
+CarFromJapan,Honda,Fit,2021,52960,1300,Diesel,Manual,Sedan,872946,2026-06-03
+SBT Japan,Honda,Fit,2021,62200,1300,Hybrid,CVT,Sedan,703291,2026-06-03
+CarFromJapan,Honda,Fit,2022,41763,1300,Hybrid,Manual,Hatchback,661325,2026-06-03
+BE FORWARD,Honda,Fit,2022,50054,1300,Diesel,Automatic,SUV,633372,2026-06-03
+BE FORWARD,Honda,Fit,2022,42820,1300,Petrol,CVT,SUV,601166,2026-06-03
+BE FORWARD,Honda,Fit,2023,43580,1300,Diesel,Manual,SUV,675455,2026-06-03
+SBT Japan,Honda,Fit,2023,44004,1300,Petrol,Automatic,Wagon,762066,2026-06-03
+CarFromJapan,Honda,Fit,2023,35803,1300,Petrol,Automatic,SUV,829665,2026-06-03
+CarFromJapan,Honda,Fit,2024,15199,1300,Petrol,Automatic,SUV,819760,2026-06-03
+SBT Japan,Honda,Fit,2024,16490,1300,Diesel,Manual,Sedan,680072,2026-06-03
+BE FORWARD,Honda,Fit,2024,20811,1300,Petrol,CVT,Wagon,884959,2026-06-03
+SBT Japan,Honda,Vezel,2018,87846,1500,Diesel,CVT,Wagon,1561649,2026-06-03
+SBT Japan,Honda,Vezel,2018,94549,1500,Petrol,Automatic,Wagon,1530457,2026-06-03
+SBT Japan,Honda,Vezel,2018,75899,1500,Hybrid,Manual,Wagon,1763874,2026-06-03
+SBT Japan,Honda,Vezel,2019,73904,1500,Petrol,Automatic,SUV,1444260,2026-06-03
+BE FORWARD,Honda,Vezel,2019,68450,1500,Hybrid,Manual,Sedan,1342299,2026-06-03
+CarFromJapan,Honda,Vezel,2019,75024,1500,Petrol,Automatic,SUV,1558626,2026-06-03
+CarFromJapan,Honda,Vezel,2020,66087,1500,Petrol,Automatic,Sedan,1428814,2026-06-03
+BE FORWARD,Honda,Vezel,2020,58469,1500,Hybrid,Automatic,Wagon,1531922,2026-06-03
+BE FORWARD,Honda,Vezel,2020,58901,1500,Petrol,Automatic,Sedan,1348868,2026-06-03
+BE FORWARD,Honda,Vezel,2021,61028,1500,Petrol,Manual,Sedan,1671454,2026-06-03
+CarFromJapan,Honda,Vezel,2021,52605,1500,Hybrid,Automatic,Hatchback,1635733,2026-06-03
+CarFromJapan,Honda,Vezel,2021,59602,1500,Hybrid,Manual,Wagon,1836828,2026-06-03
+BE FORWARD,Honda,Vezel,2022,39271,1500,Petrol,CVT,Sedan,1382919,2026-06-03
+SBT Japan,Honda,Vezel,2022,39264,1500,Petrol,CVT,Sedan,1847193,2026-06-03
+BE FORWARD,Honda,Vezel,2022,39893,1500,Diesel,Manual,Wagon,1780614,2026-06-03
+SBT Japan,Honda,Vezel,2023,31554,1500,Hybrid,Automatic,Hatchback,1393965,2026-06-03
+SBT Japan,Honda,Vezel,2023,34528,1500,Petrol,Automatic,Sedan,1395335,2026-06-03
+BE FORWARD,Honda,Vezel,2023,30958,1500,Diesel,Manual,Wagon,1744883,2026-06-03
+BE FORWARD,Honda,Vezel,2024,22444,1500,Diesel,CVT,Hatchback,1468844,2026-06-03
+BE FORWARD,Honda,Vezel,2024,33256,1500,Hybrid,CVT,SUV,1618625,2026-06-03
+BE FORWARD,Honda,Vezel,2024,29118,1500,Diesel,Automatic,SUV,1363402,2026-06-03
+SBT Japan,Honda,Civic,2018,87724,1800,Petrol,CVT,SUV,1022351,2026-06-03
+BE FORWARD,Honda,Civic,2018,81429,1800,Hybrid,Manual,Hatchback,1182012,2026-06-03
+BE FORWARD,Honda,Civic,2018,78532,1800,Diesel,CVT,Wagon,1134680,2026-06-03
+BE FORWARD,Honda,Civic,2019,73789,1800,Petrol,CVT,Sedan,1021580,2026-06-03
+BE FORWARD,Honda,Civic,2019,79021,1800,Diesel,Manual,Hatchback,1668819,2026-06-03
+SBT Japan,Honda,Civic,2019,68356,1800,Petrol,Manual,SUV,1696160,2026-06-03
+CarFromJapan,Honda,Civic,2020,71919,1800,Petrol,Automatic,Hatchback,1574867,2026-06-03
+SBT Japan,Honda,Civic,2020,58246,1800,Hybrid,CVT,Hatchback,1010283,2026-06-03
+BE FORWARD,Honda,Civic,2020,65330,1800,Hybrid,Manual,Wagon,1016323,2026-06-03
+BE FORWARD,Honda,Civic,2021,49729,1800,Diesel,Automatic,Hatchback,1357405,2026-06-03
+SBT Japan,Honda,Civic,2021,47894,1800,Diesel,Automatic,Sedan,1378959,2026-06-03
+BE FORWARD,Honda,Civic,2021,58295,1800,Petrol,Manual,Hatchback,1167113,2026-06-03
+SBT Japan,Honda,Civic,2022,47971,1800,Hybrid,CVT,Wagon,1133117,2026-06-03
+SBT Japan,Honda,Civic,2022,45479,1800,Diesel,Automatic,Sedan,1551846,2026-06-03
+SBT Japan,Honda,Civic,2022,48753,1800,Hybrid,Automatic,Hatchback,1322144,2026-06-03
+BE FORWARD,Honda,Civic,2023,25629,1800,Petrol,CVT,Sedan,1454890,2026-06-03
+BE FORWARD,Honda,Civic,2023,44098,1800,Petrol,CVT,Wagon,1394654,2026-06-03
+BE FORWARD,Honda,Civic,2023,43291,1800,Diesel,Manual,Wagon,1569965,2026-06-03
+SBT Japan,Honda,Civic,2024,18646,1800,Petrol,CVT,SUV,1655359,2026-06-03
+CarFromJapan,Honda,Civic,2024,30577,1800,Petrol,Automatic,Wagon,1000920,2026-06-03
+CarFromJapan,Honda,Civic,2024,31607,1800,Petrol,Manual,Wagon,1491726,2026-06-03
+SBT Japan,Honda,Accord,2018,94470,2000,Petrol,Automatic,Wagon,2033604,2026-06-03
+SBT Japan,Honda,Accord,2018,85021,2000,Petrol,CVT,Sedan,2059256,2026-06-03
+SBT Japan,Honda,Accord,2018,87514,2000,Petrol,Manual,Wagon,2030910,2026-06-03
+SBT Japan,Honda,Accord,2019,81607,2000,Petrol,Manual,Wagon,2162417,2026-06-03
+CarFromJapan,Honda,Accord,2019,84051,2000,Diesel,Automatic,SUV,2121788,2026-06-03
+CarFromJapan,Honda,Accord,2019,70558,2000,Hybrid,CVT,SUV,2265212,2026-06-03
+CarFromJapan,Honda,Accord,2020,70860,2000,Hybrid,CVT,SUV,2200263,2026-06-03
+CarFromJapan,Honda,Accord,2020,62009,2000,Petrol,Manual,SUV,1850994,2026-06-03
+SBT Japan,Honda,Accord,2020,66823,2000,Petrol,Manual,Wagon,1750852,2026-06-03
+BE FORWARD,Honda,Accord,2021,53758,2000,Hybrid,CVT,SUV,2033432,2026-06-03
+CarFromJapan,Honda,Accord,2021,52152,2000,Petrol,Automatic,Hatchback,1961361,2026-06-03
+SBT Japan,Honda,Accord,2021,62232,2000,Petrol,Automatic,SUV,1903752,2026-06-03
+CarFromJapan,Honda,Accord,2022,41608,2000,Hybrid,Automatic,Sedan,1590162,2026-06-03
+CarFromJapan,Honda,Accord,2022,52987,2000,Petrol,Automatic,Wagon,1723940,2026-06-03
+CarFromJapan,Honda,Accord,2022,44682,2000,Petrol,CVT,Wagon,1806302,2026-06-03
+BE FORWARD,Honda,Accord,2023,33842,2000,Diesel,Automatic,Sedan,2320042,2026-06-03
+CarFromJapan,Honda,Accord,2023,41295,2000,Hybrid,Manual,Sedan,1904614,2026-06-03
+SBT Japan,Honda,Accord,2023,41504,2000,Petrol,Manual,SUV,1518875,2026-06-03
+BE FORWARD,Honda,Accord,2024,24549,2000,Petrol,CVT,Hatchback,2691430,2026-06-03
+SBT Japan,Honda,Accord,2024,27581,2000,Petrol,Manual,Wagon,2082692,2026-06-03
+CarFromJapan,Honda,Accord,2024,22247,2000,Hybrid,Manual,Wagon,1927184,2026-06-03
+BE FORWARD,Honda,CR-V,2018,79729,2000,Diesel,Automatic,SUV,2343406,2026-06-03
+CarFromJapan,Honda,CR-V,2018,91361,2000,Petrol,Manual,Wagon,2065996,2026-06-03
+CarFromJapan,Honda,CR-V,2018,81134,2000,Diesel,CVT,Hatchback,2300673,2026-06-03
+SBT Japan,Honda,CR-V,2019,80720,2000,Diesel,CVT,SUV,2082870,2026-06-03
+BE FORWARD,Honda,CR-V,2019,67730,2000,Diesel,Manual,Sedan,1879299,2026-06-03
+BE FORWARD,Honda,CR-V,2019,77569,2000,Petrol,CVT,Wagon,2463361,2026-06-03
+BE FORWARD,Honda,CR-V,2020,73122,2000,Petrol,Manual,Wagon,2638600,2026-06-03
+CarFromJapan,Honda,CR-V,2020,62683,2000,Petrol,CVT,SUV,2699319,2026-06-03
+SBT Japan,Honda,CR-V,2020,62894,2000,Petrol,Automatic,Wagon,2539044,2026-06-03
+SBT Japan,Honda,CR-V,2021,53340,2000,Petrol,Automatic,Wagon,2289785,2026-06-03
+BE FORWARD,Honda,CR-V,2021,62631,2000,Petrol,Manual,Hatchback,2149748,2026-06-03
+CarFromJapan,Honda,CR-V,2021,52157,2000,Petrol,Manual,Sedan,2048932,2026-06-03
+BE FORWARD,Honda,CR-V,2022,48931,2000,Petrol,CVT,Hatchback,2317650,2026-06-03
+CarFromJapan,Honda,CR-V,2022,54206,2000,Petrol,Manual,Hatchback,1915724,2026-06-03
+BE FORWARD,Honda,CR-V,2022,36401,2000,Petrol,Manual,Sedan,2611240,2026-06-03
+CarFromJapan,Honda,CR-V,2023,26017,2000,Petrol,Automatic,Sedan,2620928,2026-06-03
+CarFromJapan,Honda,CR-V,2023,32706,2000,Petrol,Manual,Wagon,2692427,2026-06-03
+BE FORWARD,Honda,CR-V,2023,26525,2000,Petrol,Manual,Sedan,2608120,2026-06-03
+SBT Japan,Honda,CR-V,2024,22287,2000,Petrol,Manual,SUV,2375643,2026-06-03
+CarFromJapan,Honda,CR-V,2024,19750,2000,Petrol,CVT,Sedan,2790735,2026-06-03
+CarFromJapan,Honda,CR-V,2024,16622,2000,Hybrid,Automatic,Sedan,2170106,2026-06-03
+CarFromJapan,Nissan,Note,2018,93197,1200,Hybrid,CVT,Sedan,595458,2026-06-03
+SBT Japan,Nissan,Note,2018,86891,1200,Petrol,CVT,Wagon,512828,2026-06-03
+BE FORWARD,Nissan,Note,2018,89971,1200,Petrol,Automatic,Hatchback,499131,2026-06-03
+CarFromJapan,Nissan,Note,2019,83666,1200,Petrol,CVT,SUV,718388,2026-06-03
+BE FORWARD,Nissan,Note,2019,71485,1200,Diesel,Manual,Sedan,794305,2026-06-03
+BE FORWARD,Nissan,Note,2019,81072,1200,Hybrid,CVT,Wagon,606625,2026-06-03
+CarFromJapan,Nissan,Note,2020,73793,1200,Hybrid,Manual,Hatchback,731791,2026-06-03
+SBT Japan,Nissan,Note,2020,70596,1200,Petrol,Manual,Wagon,562263,2026-06-03
+SBT Japan,Nissan,Note,2020,62344,1200,Petrol,CVT,Wagon,725014,2026-06-03
+BE FORWARD,Nissan,Note,2021,61458,1200,Petrol,Automatic,Wagon,565326,2026-06-03
+CarFromJapan,Nissan,Note,2021,48838,1200,Petrol,CVT,Hatchback,706638,2026-06-03
+CarFromJapan,Nissan,Note,2021,57812,1200,Petrol,Manual,Sedan,766860,2026-06-03
+BE FORWARD,Nissan,Note,2022,45752,1200,Hybrid,CVT,SUV,782060,2026-06-03
+CarFromJapan,Nissan,Note,2022,35188,1200,Diesel,CVT,SUV,751094,2026-06-03
+BE FORWARD,Nissan,Note,2022,53275,1200,Diesel,Automatic,Wagon,740303,2026-06-03
+BE FORWARD,Nissan,Note,2023,33901,1200,Diesel,CVT,Hatchback,656070,2026-06-03
+SBT Japan,Nissan,Note,2023,38714,1200,Petrol,Manual,Hatchback,598770,2026-06-03
+BE FORWARD,Nissan,Note,2023,31881,1200,Diesel,Manual,Sedan,583062,2026-06-03
+CarFromJapan,Nissan,Note,2024,20224,1200,Petrol,Automatic,Hatchback,650650,2026-06-03
+SBT Japan,Nissan,Note,2024,19404,1200,Hybrid,CVT,Wagon,766256,2026-06-03
+SBT Japan,Nissan,Note,2024,31683,1200,Diesel,CVT,SUV,763472,2026-06-03
+BE FORWARD,Nissan,X-Trail,2018,82063,2000,Petrol,Manual,Hatchback,1293588,2026-06-03
+SBT Japan,Nissan,X-Trail,2018,88608,2000,Petrol,Automatic,Wagon,1311707,2026-06-03
+BE FORWARD,Nissan,X-Trail,2018,84480,2000,Petrol,Manual,Hatchback,1324229,2026-06-03
+BE FORWARD,Nissan,X-Trail,2019,81443,2000,Diesel,CVT,SUV,1619840,2026-06-03
+BE FORWARD,Nissan,X-Trail,2019,78579,2000,Hybrid,Manual,Hatchback,1417420,2026-06-03
+SBT Japan,Nissan,X-Trail,2019,78196,2000,Petrol,CVT,SUV,1920076,2026-06-03
+SBT Japan,Nissan,X-Trail,2020,73343,2000,Petrol,CVT,Hatchback,1319179,2026-06-03
+SBT Japan,Nissan,X-Trail,2020,60045,2000,Petrol,CVT,Wagon,1600201,2026-06-03
+CarFromJapan,Nissan,X-Trail,2020,67012,2000,Petrol,Manual,Hatchback,1565313,2026-06-03
+CarFromJapan,Nissan,X-Trail,2021,59549,2000,Hybrid,CVT,SUV,1942593,2026-06-03
+CarFromJapan,Nissan,X-Trail,2021,62398,2000,Diesel,Automatic,Sedan,1946765,2026-06-03
+CarFromJapan,Nissan,X-Trail,2021,55866,2000,Hybrid,Manual,Wagon,1719564,2026-06-03
+CarFromJapan,Nissan,X-Trail,2022,50074,2000,Diesel,Automatic,Sedan,1848667,2026-06-03
+BE FORWARD,Nissan,X-Trail,2022,39075,2000,Hybrid,Manual,Hatchback,1461464,2026-06-03
+BE FORWARD,Nissan,X-Trail,2022,44554,2000,Petrol,Automatic,SUV,1450395,2026-06-03
+CarFromJapan,Nissan,X-Trail,2023,39628,2000,Diesel,Manual,Sedan,1923010,2026-06-03
+BE FORWARD,Nissan,X-Trail,2023,30351,2000,Diesel,CVT,Sedan,1785991,2026-06-03
+SBT Japan,Nissan,X-Trail,2023,40764,2000,Petrol,CVT,Sedan,1471564,2026-06-03
+CarFromJapan,Nissan,X-Trail,2024,26359,2000,Petrol,Automatic,SUV,1699456,2026-06-03
+BE FORWARD,Nissan,X-Trail,2024,19500,2000,Diesel,CVT,Wagon,1621928,2026-06-03
+BE FORWARD,Nissan,X-Trail,2024,26562,2000,Diesel,Automatic,SUV,1654626,2026-06-03
+CarFromJapan,Nissan,Qashqai,2018,90011,1600,Petrol,Automatic,Sedan,1456982,2026-06-03
+CarFromJapan,Nissan,Qashqai,2018,76000,1600,Petrol,CVT,Hatchback,1283606,2026-06-03
+SBT Japan,Nissan,Qashqai,2018,79342,1600,Diesel,Manual,Hatchback,1278793,2026-06-03
+SBT Japan,Nissan,Qashqai,2019,78521,1600,Petrol,Automatic,Sedan,1379910,2026-06-03
+CarFromJapan,Nissan,Qashqai,2019,67173,1600,Petrol,Manual,SUV,1620059,2026-06-03
+CarFromJapan,Nissan,Qashqai,2019,77862,1600,Hybrid,Manual,Hatchback,1355514,2026-06-03
+SBT Japan,Nissan,Qashqai,2020,70425,1600,Petrol,CVT,SUV,1671694,2026-06-03
+BE FORWARD,Nissan,Qashqai,2020,74692,1600,Hybrid,CVT,SUV,1739020,2026-06-03
+SBT Japan,Nissan,Qashqai,2020,67938,1600,Hybrid,Automatic,Sedan,1444786,2026-06-03
+CarFromJapan,Nissan,Qashqai,2021,61866,1600,Petrol,Automatic,Hatchback,1534426,2026-06-03
+SBT Japan,Nissan,Qashqai,2021,48447,1600,Hybrid,Manual,Wagon,1770956,2026-06-03
+CarFromJapan,Nissan,Qashqai,2021,51244,1600,Petrol,Automatic,SUV,1626229,2026-06-03
+BE FORWARD,Nissan,Qashqai,2022,45345,1600,Petrol,Automatic,Sedan,1848602,2026-06-03
+BE FORWARD,Nissan,Qashqai,2022,38921,1600,Petrol,CVT,Wagon,1307564,2026-06-03
+BE FORWARD,Nissan,Qashqai,2022,43287,1600,Hybrid,CVT,Hatchback,1489893,2026-06-03
+CarFromJapan,Nissan,Qashqai,2023,30920,1600,Petrol,CVT,SUV,1296960,2026-06-03
+CarFromJapan,Nissan,Qashqai,2023,31447,1600,Hybrid,CVT,SUV,1605201,2026-06-03
+CarFromJapan,Nissan,Qashqai,2023,29449,1600,Petrol,Manual,Wagon,1921242,2026-06-03
+BE FORWARD,Nissan,Qashqai,2024,33520,1600,Petrol,Automatic,Wagon,1729269,2026-06-03
+BE FORWARD,Nissan,Qashqai,2024,21067,1600,Petrol,Manual,Wagon,1325816,2026-06-03
+BE FORWARD,Nissan,Qashqai,2024,34600,1600,Hybrid,Manual,SUV,1427732,2026-06-03
+CarFromJapan,Nissan,Leaf,2018,88053,0,Hybrid,Manual,SUV,2121009,2026-06-03
+BE FORWARD,Nissan,Leaf,2018,81080,0,Petrol,Manual,Hatchback,1664693,2026-06-03
+BE FORWARD,Nissan,Leaf,2018,75851,0,Petrol,CVT,Hatchback,1963825,2026-06-03
+SBT Japan,Nissan,Leaf,2019,70762,0,Petrol,CVT,Wagon,2054286,2026-06-03
+BE FORWARD,Nissan,Leaf,2019,77035,0,Petrol,Manual,Hatchback,1727947,2026-06-03
+CarFromJapan,Nissan,Leaf,2019,77938,0,Petrol,Manual,Hatchback,1872683,2026-06-03
+SBT Japan,Nissan,Leaf,2020,69557,0,Petrol,Manual,SUV,1945591,2026-06-03
+SBT Japan,Nissan,Leaf,2020,60853,0,Petrol,Manual,Sedan,1942968,2026-06-03
+SBT Japan,Nissan,Leaf,2020,66684,0,Hybrid,Automatic,Wagon,1547474,2026-06-03
+BE FORWARD,Nissan,Leaf,2021,61151,0,Petrol,Manual,SUV,2028349,2026-06-03
+BE FORWARD,Nissan,Leaf,2021,46102,0,Diesel,Automatic,Sedan,2493341,2026-06-03
+CarFromJapan,Nissan,Leaf,2021,59410,0,Petrol,Manual,Hatchback,2117958,2026-06-03
+CarFromJapan,Nissan,Leaf,2022,44142,0,Petrol,Automatic,Wagon,2341019,2026-06-03
+CarFromJapan,Nissan,Leaf,2022,45483,0,Hybrid,Automatic,Hatchback,1799941,2026-06-03
+BE FORWARD,Nissan,Leaf,2022,37747,0,Petrol,Manual,Hatchback,2480058,2026-06-03
+SBT Japan,Nissan,Leaf,2023,32600,0,Hybrid,Manual,SUV,1947491,2026-06-03
+SBT Japan,Nissan,Leaf,2023,28567,0,Diesel,Automatic,Wagon,2385356,2026-06-03
+CarFromJapan,Nissan,Leaf,2023,43292,0,Petrol,Automatic,SUV,2153415,2026-06-03
+CarFromJapan,Nissan,Leaf,2024,16069,0,Diesel,Automatic,Hatchback,1941128,2026-06-03
+SBT Japan,Nissan,Leaf,2024,19114,0,Petrol,CVT,Wagon,1936320,2026-06-03
+CarFromJapan,Nissan,Leaf,2024,29229,0,Petrol,CVT,Hatchback,2003776,2026-06-03
+SBT Japan,Nissan,Skyline,2018,79701,2500,Diesel,Manual,Wagon,2929146,2026-06-03
+BE FORWARD,Nissan,Skyline,2018,75286,2500,Hybrid,Automatic,Sedan,2153132,2026-06-03
+SBT Japan,Nissan,Skyline,2018,84227,2500,Petrol,CVT,SUV,3080677,2026-06-03
+SBT Japan,Nissan,Skyline,2019,77547,2500,Petrol,Automatic,SUV,2243426,2026-06-03
+BE FORWARD,Nissan,Skyline,2019,81834,2500,Petrol,Automatic,Wagon,2597589,2026-06-03
+CarFromJapan,Nissan,Skyline,2019,81318,2500,Petrol,Manual,Sedan,2872343,2026-06-03
+CarFromJapan,Nissan,Skyline,2020,55376,2500,Petrol,Automatic,Wagon,2393608,2026-06-03
+BE FORWARD,Nissan,Skyline,2020,62926,2500,Petrol,Automatic,Sedan,2133851,2026-06-03
+CarFromJapan,Nissan,Skyline,2020,64849,2500,Petrol,Manual,Wagon,2545113,2026-06-03
+SBT Japan,Nissan,Skyline,2021,52458,2500,Petrol,CVT,Sedan,2277263,2026-06-03
+BE FORWARD,Nissan,Skyline,2021,53944,2500,Diesel,Manual,Sedan,3306738,2026-06-03
+SBT Japan,Nissan,Skyline,2021,59436,2500,Hybrid,CVT,Sedan,2171693,2026-06-03
+CarFromJapan,Nissan,Skyline,2022,48147,2500,Petrol,Automatic,Hatchback,2941539,2026-06-03
+CarFromJapan,Nissan,Skyline,2022,41054,2500,Hybrid,CVT,Sedan,2022675,2026-06-03
+CarFromJapan,Nissan,Skyline,2022,37549,2500,Petrol,Automatic,SUV,3079514,2026-06-03
+CarFromJapan,Nissan,Skyline,2023,34687,2500,Petrol,Manual,Wagon,3376515,2026-06-03
+SBT Japan,Nissan,Skyline,2023,29235,2500,Petrol,CVT,Sedan,3518473,2026-06-03
+BE FORWARD,Nissan,Skyline,2023,33686,2500,Petrol,CVT,SUV,2936773,2026-06-03
+CarFromJapan,Nissan,Skyline,2024,19009,2500,Petrol,CVT,Sedan,2460194,2026-06-03
+BE FORWARD,Nissan,Skyline,2024,23642,2500,Petrol,CVT,Wagon,2650531,2026-06-03
+SBT Japan,Nissan,Skyline,2024,29449,2500,Petrol,Automatic,Hatchback,3647388,2026-06-03
+CarFromJapan,Mazda,Demio,2018,88683,1300,Petrol,CVT,Wagon,550208,2026-06-03
+BE FORWARD,Mazda,Demio,2018,82541,1300,Petrol,CVT,Wagon,694388,2026-06-03
+CarFromJapan,Mazda,Demio,2018,90285,1300,Hybrid,Manual,Wagon,540382,2026-06-03
+SBT Japan,Mazda,Demio,2019,78171,1300,Petrol,CVT,Wagon,750357,2026-06-03
+CarFromJapan,Mazda,Demio,2019,81018,1300,Petrol,Automatic,Hatchback,616643,2026-06-03
+CarFromJapan,Mazda,Demio,2019,70720,1300,Petrol,Manual,Wagon,674456,2026-06-03
+SBT Japan,Mazda,Demio,2020,72983,1300,Diesel,Automatic,Hatchback,685881,2026-06-03
+SBT Japan,Mazda,Demio,2020,61809,1300,Hybrid,CVT,Sedan,752752,2026-06-03
+BE FORWARD,Mazda,Demio,2020,59594,1300,Petrol,Manual,Hatchback,584203,2026-06-03
+SBT Japan,Mazda,Demio,2021,61965,1300,Petrol,CVT,Wagon,794408,2026-06-03
+BE FORWARD,Mazda,Demio,2021,46699,1300,Petrol,Automatic,Wagon,619649,2026-06-03
+SBT Japan,Mazda,Demio,2021,56312,1300,Diesel,Automatic,Hatchback,609350,2026-06-03
+SBT Japan,Mazda,Demio,2022,43266,1300,Diesel,Automatic,Sedan,587218,2026-06-03
+BE FORWARD,Mazda,Demio,2022,53109,1300,Petrol,Automatic,Sedan,768812,2026-06-03
+BE FORWARD,Mazda,Demio,2022,40390,1300,Diesel,CVT,Sedan,632927,2026-06-03
+CarFromJapan,Mazda,Demio,2023,31236,1300,Hybrid,CVT,Sedan,699203,2026-06-03
+CarFromJapan,Mazda,Demio,2023,30578,1300,Hybrid,Manual,SUV,645455,2026-06-03
+SBT Japan,Mazda,Demio,2023,42366,1300,Hybrid,CVT,SUV,694061,2026-06-03
+BE FORWARD,Mazda,Demio,2024,24173,1300,Diesel,Manual,SUV,759770,2026-06-03
+SBT Japan,Mazda,Demio,2024,16795,1300,Petrol,Automatic,Sedan,831441,2026-06-03
+BE FORWARD,Mazda,Demio,2024,31237,1300,Petrol,Manual,SUV,793705,2026-06-03
+SBT Japan,Mazda,Axela,2018,83877,1500,Diesel,Automatic,Wagon,856942,2026-06-03
+SBT Japan,Mazda,Axela,2018,77926,1500,Hybrid,CVT,Hatchback,822347,2026-06-03
+CarFromJapan,Mazda,Axela,2018,79869,1500,Petrol,Automatic,SUV,1074636,2026-06-03
+CarFromJapan,Mazda,Axela,2019,80175,1500,Hybrid,Automatic,Hatchback,775879,2026-06-03
+CarFromJapan,Mazda,Axela,2019,78357,1500,Hybrid,Automatic,Wagon,861072,2026-06-03
+SBT Japan,Mazda,Axela,2019,83422,1500,Petrol,Automatic,Wagon,979420,2026-06-03
+CarFromJapan,Mazda,Axela,2020,66498,1500,Petrol,Manual,Hatchback,1199926,2026-06-03
+CarFromJapan,Mazda,Axela,2020,67500,1500,Petrol,Automatic,Sedan,841675,2026-06-03
+SBT Japan,Mazda,Axela,2020,62569,1500,Diesel,Manual,SUV,810286,2026-06-03
+CarFromJapan,Mazda,Axela,2021,58226,1500,Hybrid,CVT,Hatchback,1069259,2026-06-03
+CarFromJapan,Mazda,Axela,2021,57332,1500,Petrol,Manual,Wagon,1101076,2026-06-03
+CarFromJapan,Mazda,Axela,2021,57755,1500,Petrol,Manual,SUV,1283479,2026-06-03
+CarFromJapan,Mazda,Axela,2022,50826,1500,Petrol,CVT,Hatchback,1120170,2026-06-03
+BE FORWARD,Mazda,Axela,2022,47974,1500,Petrol,Manual,Sedan,1272102,2026-06-03
+CarFromJapan,Mazda,Axela,2022,40921,1500,Diesel,CVT,Wagon,879192,2026-06-03
+BE FORWARD,Mazda,Axela,2023,39990,1500,Diesel,CVT,Hatchback,1071166,2026-06-03
+SBT Japan,Mazda,Axela,2023,28254,1500,Diesel,CVT,Wagon,1327775,2026-06-03
+BE FORWARD,Mazda,Axela,2023,41120,1500,Hybrid,CVT,SUV,1180881,2026-06-03
+CarFromJapan,Mazda,Axela,2024,19137,1500,Petrol,Manual,Sedan,1396633,2026-06-03
+CarFromJapan,Mazda,Axela,2024,16886,1500,Diesel,Manual,Wagon,1069194,2026-06-03
+SBT Japan,Mazda,Axela,2024,26542,1500,Hybrid,CVT,SUV,954340,2026-06-03
+SBT Japan,Mazda,CX-5,2018,89790,2200,Diesel,Automatic,Sedan,2513363,2026-06-03
+SBT Japan,Mazda,CX-5,2018,88140,2200,Hybrid,CVT,SUV,2322112,2026-06-03
+CarFromJapan,Mazda,CX-5,2018,94567,2200,Diesel,Manual,SUV,2150820,2026-06-03
+BE FORWARD,Mazda,CX-5,2019,77995,2200,Petrol,Automatic,Hatchback,2326079,2026-06-03
+CarFromJapan,Mazda,CX-5,2019,78038,2200,Hybrid,CVT,Sedan,2699833,2026-06-03
+SBT Japan,Mazda,CX-5,2019,76130,2200,Petrol,Automatic,SUV,1873286,2026-06-03
+BE FORWARD,Mazda,CX-5,2020,61444,2200,Petrol,Automatic,Hatchback,2761174,2026-06-03
+SBT Japan,Mazda,CX-5,2020,61822,2200,Petrol,Automatic,Hatchback,2277047,2026-06-03
+BE FORWARD,Mazda,CX-5,2020,62158,2200,Hybrid,Automatic,Wagon,2699089,2026-06-03
+SBT Japan,Mazda,CX-5,2021,54912,2200,Hybrid,CVT,Wagon,2106541,2026-06-03
+BE FORWARD,Mazda,CX-5,2021,62782,2200,Diesel,Automatic,Sedan,2762515,2026-06-03
+BE FORWARD,Mazda,CX-5,2021,63049,2200,Petrol,Manual,Wagon,2132592,2026-06-03
+SBT Japan,Mazda,CX-5,2022,35056,2200,Petrol,Automatic,SUV,2566590,2026-06-03
+CarFromJapan,Mazda,CX-5,2022,50731,2200,Petrol,CVT,Wagon,2665826,2026-06-03
+CarFromJapan,Mazda,CX-5,2022,54176,2200,Hybrid,Manual,SUV,2301601,2026-06-03
+CarFromJapan,Mazda,CX-5,2023,31726,2200,Diesel,CVT,Sedan,2333269,2026-06-03
+BE FORWARD,Mazda,CX-5,2023,28730,2200,Diesel,Manual,Hatchback,2321225,2026-06-03
+CarFromJapan,Mazda,CX-5,2023,41735,2200,Petrol,Automatic,Wagon,2030299,2026-06-03
+SBT Japan,Mazda,CX-5,2024,16908,2200,Petrol,Automatic,Hatchback,2840710,2026-06-03
+BE FORWARD,Mazda,CX-5,2024,23113,2200,Petrol,Automatic,Wagon,2208013,2026-06-03
+SBT Japan,Mazda,CX-5,2024,20849,2200,Petrol,CVT,SUV,2892418,2026-06-03
+SBT Japan,Mazda,Atenza,2018,88250,2500,Hybrid,Manual,SUV,1680858,2026-06-03
+SBT Japan,Mazda,Atenza,2018,89945,2500,Diesel,Automatic,Hatchback,1529449,2026-06-03
+CarFromJapan,Mazda,Atenza,2018,82671,2500,Hybrid,CVT,Hatchback,2096643,2026-06-03
+BE FORWARD,Mazda,Atenza,2019,83249,2500,Petrol,CVT,Wagon,2235301,2026-06-03
+CarFromJapan,Mazda,Atenza,2019,77080,2500,Petrol,CVT,Sedan,1880678,2026-06-03
+SBT Japan,Mazda,Atenza,2019,81217,2500,Diesel,CVT,Hatchback,1585082,2026-06-03
+SBT Japan,Mazda,Atenza,2020,68822,2500,Hybrid,Automatic,SUV,2271959,2026-06-03
+CarFromJapan,Mazda,Atenza,2020,57729,2500,Diesel,Manual,Wagon,1513723,2026-06-03
+BE FORWARD,Mazda,Atenza,2020,72787,2500,Petrol,Automatic,Wagon,1912448,2026-06-03
+BE FORWARD,Mazda,Atenza,2021,55701,2500,Diesel,CVT,SUV,1807470,2026-06-03
+CarFromJapan,Mazda,Atenza,2021,64871,2500,Petrol,Automatic,Sedan,2112884,2026-06-03
+BE FORWARD,Mazda,Atenza,2021,61897,2500,Hybrid,Automatic,Hatchback,1594691,2026-06-03
+CarFromJapan,Mazda,Atenza,2022,50947,2500,Petrol,CVT,SUV,1770113,2026-06-03
+BE FORWARD,Mazda,Atenza,2022,49374,2500,Diesel,Automatic,Sedan,2069162,2026-06-03
+BE FORWARD,Mazda,Atenza,2022,47251,2500,Petrol,Manual,SUV,2314836,2026-06-03
+SBT Japan,Mazda,Atenza,2023,28979,2500,Diesel,CVT,Hatchback,2247825,2026-06-03
+SBT Japan,Mazda,Atenza,2023,28773,2500,Petrol,Automatic,Wagon,1951913,2026-06-03
+BE FORWARD,Mazda,Atenza,2023,32493,2500,Petrol,Manual,Wagon,1644826,2026-06-03
+SBT Japan,Mazda,Atenza,2024,16385,2500,Petrol,Manual,Wagon,2324526,2026-06-03
+BE FORWARD,Mazda,Atenza,2024,28931,2500,Petrol,Automatic,Hatchback,1772191,2026-06-03
+SBT Japan,Mazda,Atenza,2024,24981,2500,Petrol,CVT,Wagon,1675846,2026-06-03
+CarFromJapan,Subaru,Forester,2018,81538,2000,Petrol,CVT,Hatchback,1727640,2026-06-03
+CarFromJapan,Subaru,Forester,2018,87532,2000,Petrol,Manual,SUV,2487276,2026-06-03
+CarFromJapan,Subaru,Forester,2018,87234,2000,Petrol,CVT,Sedan,2446819,2026-06-03
+SBT Japan,Subaru,Forester,2019,74538,2000,Petrol,CVT,Hatchback,2488652,2026-06-03
+CarFromJapan,Subaru,Forester,2019,84675,2000,Hybrid,Automatic,SUV,2338840,2026-06-03
+SBT Japan,Subaru,Forester,2019,68405,2000,Diesel,Automatic,Sedan,1935739,2026-06-03
+CarFromJapan,Subaru,Forester,2020,64735,2000,Petrol,Manual,SUV,2520613,2026-06-03
+CarFromJapan,Subaru,Forester,2020,58100,2000,Diesel,Manual,Wagon,2112186,2026-06-03
+SBT Japan,Subaru,Forester,2020,62542,2000,Hybrid,Automatic,Wagon,2589782,2026-06-03
+SBT Japan,Subaru,Forester,2021,47161,2000,Diesel,Manual,Hatchback,1805143,2026-06-03
+CarFromJapan,Subaru,Forester,2021,59967,2000,Diesel,CVT,SUV,2153911,2026-06-03
+CarFromJapan,Subaru,Forester,2021,46823,2000,Petrol,Automatic,Hatchback,2755861,2026-06-03
+CarFromJapan,Subaru,Forester,2022,54453,2000,Diesel,Automatic,Hatchback,2152692,2026-06-03
+BE FORWARD,Subaru,Forester,2022,52086,2000,Petrol,Manual,Wagon,2504113,2026-06-03
+SBT Japan,Subaru,Forester,2022,44939,2000,Petrol,CVT,SUV,2134344,2026-06-03
+CarFromJapan,Subaru,Forester,2023,43951,2000,Petrol,CVT,Sedan,1880904,2026-06-03
+BE FORWARD,Subaru,Forester,2023,36240,2000,Petrol,CVT,SUV,2530134,2026-06-03
+CarFromJapan,Subaru,Forester,2023,26280,2000,Petrol,Automatic,Sedan,3066813,2026-06-03
+SBT Japan,Subaru,Forester,2024,30510,2000,Hybrid,CVT,Hatchback,1985188,2026-06-03
+SBT Japan,Subaru,Forester,2024,32527,2000,Diesel,Manual,SUV,2041465,2026-06-03
+CarFromJapan,Subaru,Forester,2024,22515,2000,Petrol,CVT,Wagon,2566478,2026-06-03
+BE FORWARD,Subaru,Impreza,2018,91246,2000,Petrol,CVT,Wagon,1566061,2026-06-03
+SBT Japan,Subaru,Impreza,2018,86949,2000,Petrol,Automatic,Hatchback,1636684,2026-06-03
+SBT Japan,Subaru,Impreza,2018,76818,2000,Petrol,Automatic,Wagon,1213307,2026-06-03
+BE FORWARD,Subaru,Impreza,2019,69497,2000,Diesel,CVT,Sedan,1451237,2026-06-03
+SBT Japan,Subaru,Impreza,2019,79896,2000,Petrol,CVT,Wagon,1487887,2026-06-03
+CarFromJapan,Subaru,Impreza,2019,79558,2000,Petrol,Manual,SUV,1628395,2026-06-03
+CarFromJapan,Subaru,Impreza,2020,67999,2000,Hybrid,Manual,Wagon,1725995,2026-06-03
+BE FORWARD,Subaru,Impreza,2020,63821,2000,Petrol,Manual,Hatchback,1859440,2026-06-03
+CarFromJapan,Subaru,Impreza,2020,66017,2000,Petrol,Manual,Hatchback,1555726,2026-06-03
+CarFromJapan,Subaru,Impreza,2021,49137,2000,Diesel,Manual,SUV,1663669,2026-06-03
+SBT Japan,Subaru,Impreza,2021,46935,2000,Diesel,CVT,SUV,1754276,2026-06-03
+BE FORWARD,Subaru,Impreza,2021,45311,2000,Petrol,Manual,Sedan,1897925,2026-06-03
+BE FORWARD,Subaru,Impreza,2022,45397,2000,Petrol,Manual,SUV,1809043,2026-06-03
+BE FORWARD,Subaru,Impreza,2022,49445,2000,Petrol,Manual,Hatchback,1585493,2026-06-03
+BE FORWARD,Subaru,Impreza,2022,37687,2000,Petrol,Automatic,Hatchback,1356042,2026-06-03
+BE FORWARD,Subaru,Impreza,2023,33196,2000,Petrol,CVT,SUV,1255429,2026-06-03
+CarFromJapan,Subaru,Impreza,2023,29313,2000,Petrol,Manual,Wagon,1785228,2026-06-03
+CarFromJapan,Subaru,Impreza,2023,26859,2000,Petrol,Manual,SUV,1882058,2026-06-03
+BE FORWARD,Subaru,Impreza,2024,19905,2000,Diesel,Automatic,Wagon,1498785,2026-06-03
+CarFromJapan,Subaru,Impreza,2024,21006,2000,Petrol,Automatic,Hatchback,1755579,2026-06-03
+SBT Japan,Subaru,Impreza,2024,33892,2000,Petrol,CVT,Wagon,1861039,2026-06-03
+SBT Japan,Subaru,Legacy,2018,80865,2500,Petrol,CVT,Wagon,1637409,2026-06-03
+SBT Japan,Subaru,Legacy,2018,84874,2500,Petrol,Automatic,SUV,1670750,2026-06-03
+BE FORWARD,Subaru,Legacy,2018,84730,2500,Diesel,CVT,SUV,1815724,2026-06-03
+BE FORWARD,Subaru,Legacy,2019,76254,2500,Petrol,Automatic,SUV,2085820,2026-06-03
+CarFromJapan,Subaru,Legacy,2019,83749,2500,Petrol,CVT,Wagon,1910920,2026-06-03
+BE FORWARD,Subaru,Legacy,2019,76471,2500,Diesel,Manual,Sedan,2062897,2026-06-03
+BE FORWARD,Subaru,Legacy,2020,69492,2500,Hybrid,Automatic,Hatchback,2328367,2026-06-03
+BE FORWARD,Subaru,Legacy,2020,57910,2500,Petrol,Manual,Sedan,2412793,2026-06-03
+CarFromJapan,Subaru,Legacy,2020,58722,2500,Petrol,Automatic,SUV,2358003,2026-06-03
+BE FORWARD,Subaru,Legacy,2021,46239,2500,Petrol,Automatic,Sedan,1791833,2026-06-03
+BE FORWARD,Subaru,Legacy,2021,61701,2500,Diesel,Manual,Sedan,1818152,2026-06-03
+CarFromJapan,Subaru,Legacy,2021,47698,2500,Diesel,Automatic,SUV,1989010,2026-06-03
+CarFromJapan,Subaru,Legacy,2022,52320,2500,Petrol,Automatic,Wagon,2082483,2026-06-03
+BE FORWARD,Subaru,Legacy,2022,42940,2500,Petrol,Manual,SUV,1631968,2026-06-03
+SBT Japan,Subaru,Legacy,2022,51716,2500,Petrol,Manual,Sedan,2009439,2026-06-03
+CarFromJapan,Subaru,Legacy,2023,26937,2500,Hybrid,CVT,Sedan,1828985,2026-06-03
+CarFromJapan,Subaru,Legacy,2023,33793,2500,Hybrid,Manual,Hatchback,2369239,2026-06-03
+SBT Japan,Subaru,Legacy,2023,32836,2500,Petrol,CVT,Wagon,2400774,2026-06-03
+BE FORWARD,Subaru,Legacy,2024,20743,2500,Petrol,CVT,Sedan,2087460,2026-06-03
+CarFromJapan,Subaru,Legacy,2024,29231,2500,Hybrid,Manual,Sedan,1702715,2026-06-03
+CarFromJapan,Subaru,Legacy,2024,20606,2500,Petrol,Automatic,Sedan,1701991,2026-06-03
+SBT Japan,Subaru,Outback,2018,78732,2500,Petrol,Automatic,Wagon,2751047,2026-06-03
+CarFromJapan,Subaru,Outback,2018,80936,2500,Diesel,Manual,Wagon,1982553,2026-06-03
+BE FORWARD,Subaru,Outback,2018,84386,2500,Hybrid,CVT,Hatchback,3097214,2026-06-03
+CarFromJapan,Subaru,Outback,2019,68313,2500,Petrol,Automatic,Hatchback,2909104,2026-06-03
+SBT Japan,Subaru,Outback,2019,76015,2500,Petrol,CVT,Sedan,2933963,2026-06-03
+BE FORWARD,Subaru,Outback,2019,80109,2500,Petrol,Manual,SUV,2253116,2026-06-03
+SBT Japan,Subaru,Outback,2020,73769,2500,Petrol,Automatic,SUV,3115195,2026-06-03
+CarFromJapan,Subaru,Outback,2020,70933,2500,Petrol,CVT,Sedan,3231346,2026-06-03
+SBT Japan,Subaru,Outback,2020,68141,2500,Petrol,Automatic,Wagon,2805299,2026-06-03
+BE FORWARD,Subaru,Outback,2021,56276,2500,Petrol,CVT,Sedan,3075716,2026-06-03
+BE FORWARD,Subaru,Outback,2021,53772,2500,Petrol,Manual,SUV,2338841,2026-06-03
+SBT Japan,Subaru,Outback,2021,57116,2500,Petrol,Manual,Sedan,2467532,2026-06-03
+SBT Japan,Subaru,Outback,2022,38633,2500,Petrol,CVT,Sedan,3019272,2026-06-03
+SBT Japan,Subaru,Outback,2022,53046,2500,Diesel,CVT,Sedan,2317429,2026-06-03
+BE FORWARD,Subaru,Outback,2022,46551,2500,Hybrid,Manual,Hatchback,2414993,2026-06-03
+BE FORWARD,Subaru,Outback,2023,34571,2500,Petrol,Automatic,Wagon,2770034,2026-06-03
+CarFromJapan,Subaru,Outback,2023,41366,2500,Petrol,Manual,Wagon,2699859,2026-06-03
+SBT Japan,Subaru,Outback,2023,30066,2500,Diesel,Automatic,Hatchback,3352228,2026-06-03
+SBT Japan,Subaru,Outback,2024,19156,2500,Petrol,CVT,SUV,3780085,2026-06-03
+BE FORWARD,Subaru,Outback,2024,17821,2500,Petrol,CVT,SUV,3363278,2026-06-03
+BE FORWARD,Subaru,Outback,2024,16702,2500,Petrol,Manual,Wagon,3403583,2026-06-03
+SBT Japan,Suzuki,Swift,2018,80826,1200,Petrol,Manual,SUV,748170,2026-06-03
+SBT Japan,Suzuki,Swift,2018,94579,1200,Petrol,CVT,SUV,775075,2026-06-03
+BE FORWARD,Suzuki,Swift,2018,76031,1200,Petrol,Automatic,SUV,754301,2026-06-03
+SBT Japan,Suzuki,Swift,2019,73815,1200,Petrol,Manual,Hatchback,887708,2026-06-03
+CarFromJapan,Suzuki,Swift,2019,73050,1200,Petrol,Manual,Sedan,794240,2026-06-03
+CarFromJapan,Suzuki,Swift,2019,71023,1200,Diesel,Manual,Sedan,794493,2026-06-03
+BE FORWARD,Suzuki,Swift,2020,68621,1200,Diesel,Automatic,Sedan,696215,2026-06-03
+BE FORWARD,Suzuki,Swift,2020,72393,1200,Petrol,CVT,SUV,876165,2026-06-03
+SBT Japan,Suzuki,Swift,2020,63978,1200,Diesel,Manual,Wagon,666613,2026-06-03
+SBT Japan,Suzuki,Swift,2021,59798,1200,Petrol,Automatic,Hatchback,730747,2026-06-03
+CarFromJapan,Suzuki,Swift,2021,46020,1200,Petrol,Manual,Sedan,666933,2026-06-03
+BE FORWARD,Suzuki,Swift,2021,48308,1200,Petrol,Automatic,Wagon,759116,2026-06-03
+SBT Japan,Suzuki,Swift,2022,51887,1200,Petrol,Automatic,Sedan,621803,2026-06-03
+SBT Japan,Suzuki,Swift,2022,44033,1200,Petrol,Automatic,Sedan,806357,2026-06-03
+CarFromJapan,Suzuki,Swift,2022,52416,1200,Petrol,Automatic,Sedan,809130,2026-06-03
+SBT Japan,Suzuki,Swift,2023,40037,1200,Diesel,Automatic,Wagon,676677,2026-06-03
+BE FORWARD,Suzuki,Swift,2023,27804,1200,Petrol,Manual,Hatchback,808792,2026-06-03
+BE FORWARD,Suzuki,Swift,2023,32165,1200,Diesel,Automatic,Sedan,688627,2026-06-03
+BE FORWARD,Suzuki,Swift,2024,22770,1200,Petrol,CVT,Wagon,699365,2026-06-03
+SBT Japan,Suzuki,Swift,2024,26502,1200,Petrol,Manual,Sedan,972968,2026-06-03
+BE FORWARD,Suzuki,Swift,2024,15201,1200,Petrol,Automatic,Hatchback,679528,2026-06-03
+CarFromJapan,Suzuki,Wagon R,2018,92985,660,Hybrid,CVT,SUV,505452,2026-06-03
+SBT Japan,Suzuki,Wagon R,2018,92130,660,Petrol,CVT,Wagon,433355,2026-06-03
+CarFromJapan,Suzuki,Wagon R,2018,84844,660,Diesel,Manual,SUV,476298,2026-06-03
+SBT Japan,Suzuki,Wagon R,2019,79724,660,Diesel,Automatic,SUV,554143,2026-06-03
+SBT Japan,Suzuki,Wagon R,2019,78189,660,Petrol,Manual,SUV,616799,2026-06-03
+CarFromJapan,Suzuki,Wagon R,2019,79691,660,Hybrid,Manual,SUV,440351,2026-06-03
+SBT Japan,Suzuki,Wagon R,2020,63743,660,Petrol,Automatic,Sedan,557827,2026-06-03
+CarFromJapan,Suzuki,Wagon R,2020,69956,660,Petrol,CVT,SUV,528478,2026-06-03
+CarFromJapan,Suzuki,Wagon R,2020,70869,660,Petrol,CVT,Wagon,609969,2026-06-03
+SBT Japan,Suzuki,Wagon R,2021,58504,660,Diesel,Automatic,SUV,459396,2026-06-03
+SBT Japan,Suzuki,Wagon R,2021,56662,660,Petrol,Manual,Sedan,542268,2026-06-03
+SBT Japan,Suzuki,Wagon R,2021,46399,660,Hybrid,Manual,SUV,631314,2026-06-03
+BE FORWARD,Suzuki,Wagon R,2022,45120,660,Petrol,Automatic,SUV,434910,2026-06-03
+BE FORWARD,Suzuki,Wagon R,2022,41144,660,Petrol,Automatic,Sedan,609040,2026-06-03
+SBT Japan,Suzuki,Wagon R,2022,44424,660,Petrol,Automatic,Sedan,490652,2026-06-03
+BE FORWARD,Suzuki,Wagon R,2023,38683,660,Petrol,Automatic,Sedan,452556,2026-06-03
+BE FORWARD,Suzuki,Wagon R,2023,39828,660,Diesel,CVT,Hatchback,634272,2026-06-03
+BE FORWARD,Suzuki,Wagon R,2023,34605,660,Petrol,Automatic,Wagon,423498,2026-06-03
+CarFromJapan,Suzuki,Wagon R,2024,24573,660,Petrol,Manual,Hatchback,564670,2026-06-03
+CarFromJapan,Suzuki,Wagon R,2024,16315,660,Petrol,Automatic,Hatchback,630016,2026-06-03
+CarFromJapan,Suzuki,Wagon R,2024,23163,660,Hybrid,Automatic,SUV,447687,2026-06-03
+CarFromJapan,Suzuki,Ignis,2018,80026,1200,Hybrid,Automatic,Sedan,779488,2026-06-03
+CarFromJapan,Suzuki,Ignis,2018,78586,1200,Hybrid,Automatic,Hatchback,933195,2026-06-03
+SBT Japan,Suzuki,Ignis,2018,92496,1200,Hybrid,Automatic,Sedan,746032,2026-06-03
+BE FORWARD,Suzuki,Ignis,2019,69944,1200,Hybrid,Manual,Sedan,752938,2026-06-03
+SBT Japan,Suzuki,Ignis,2019,70493,1200,Petrol,Manual,Hatchback,854148,2026-06-03
+BE FORWARD,Suzuki,Ignis,2019,70690,1200,Diesel,Manual,Wagon,836772,2026-06-03
+SBT Japan,Suzuki,Ignis,2020,68266,1200,Petrol,Manual,Sedan,887647,2026-06-03
+SBT Japan,Suzuki,Ignis,2020,74597,1200,Diesel,Manual,SUV,741891,2026-06-03
+SBT Japan,Suzuki,Ignis,2020,57654,1200,Diesel,Automatic,Sedan,927624,2026-06-03
+SBT Japan,Suzuki,Ignis,2021,48406,1200,Diesel,CVT,Hatchback,796981,2026-06-03
+CarFromJapan,Suzuki,Ignis,2021,59668,1200,Hybrid,Manual,Wagon,973699,2026-06-03
+BE FORWARD,Suzuki,Ignis,2021,53449,1200,Petrol,Automatic,Wagon,732216,2026-06-03
+BE FORWARD,Suzuki,Ignis,2022,52081,1200,Petrol,CVT,Sedan,995217,2026-06-03
+BE FORWARD,Suzuki,Ignis,2022,43826,1200,Hybrid,Automatic,Sedan,729557,2026-06-03
+SBT Japan,Suzuki,Ignis,2022,49842,1200,Petrol,Manual,Sedan,943935,2026-06-03
+BE FORWARD,Suzuki,Ignis,2023,29046,1200,Hybrid,Automatic,Hatchback,918662,2026-06-03
+SBT Japan,Suzuki,Ignis,2023,27189,1200,Petrol,Automatic,SUV,841913,2026-06-03
+SBT Japan,Suzuki,Ignis,2023,34308,1200,Petrol,Automatic,SUV,750336,2026-06-03
+CarFromJapan,Suzuki,Ignis,2024,26940,1200,Petrol,Manual,Wagon,829484,2026-06-03
+CarFromJapan,Suzuki,Ignis,2024,15109,1200,Hybrid,Manual,SUV,954215,2026-06-03
+CarFromJapan,Suzuki,Ignis,2024,30342,1200,Petrol,Automatic,Sedan,718674,2026-06-03
+BE FORWARD,Suzuki,Jimny,2018,84264,1300,Petrol,Automatic,SUV,1813445,2026-06-03
+BE FORWARD,Suzuki,Jimny,2018,86300,1300,Hybrid,Automatic,SUV,1624458,2026-06-03
+SBT Japan,Suzuki,Jimny,2018,94858,1300,Petrol,Automatic,Wagon,1389383,2026-06-03
+BE FORWARD,Suzuki,Jimny,2019,72790,1300,Hybrid,CVT,Hatchback,1883481,2026-06-03
+BE FORWARD,Suzuki,Jimny,2019,72912,1300,Petrol,Manual,Wagon,2134323,2026-06-03
+BE FORWARD,Suzuki,Jimny,2019,84039,1300,Petrol,Automatic,SUV,1371299,2026-06-03
+SBT Japan,Suzuki,Jimny,2020,59834,1300,Petrol,Automatic,Wagon,1826475,2026-06-03
+CarFromJapan,Suzuki,Jimny,2020,58752,1300,Petrol,CVT,Wagon,1613025,2026-06-03
+CarFromJapan,Suzuki,Jimny,2020,65023,1300,Petrol,Manual,Sedan,1972975,2026-06-03
+CarFromJapan,Suzuki,Jimny,2021,58785,1300,Petrol,Manual,Hatchback,1562128,2026-06-03
+SBT Japan,Suzuki,Jimny,2021,55474,1300,Petrol,Automatic,Hatchback,2004062,2026-06-03
+BE FORWARD,Suzuki,Jimny,2021,54048,1300,Diesel,Automatic,Hatchback,1954551,2026-06-03
+CarFromJapan,Suzuki,Jimny,2022,51116,1300,Hybrid,Manual,Wagon,1658706,2026-06-03
+SBT Japan,Suzuki,Jimny,2022,52307,1300,Diesel,CVT,Hatchback,1707217,2026-06-03
+SBT Japan,Suzuki,Jimny,2022,53628,1300,Petrol,CVT,Hatchback,2067067,2026-06-03
+BE FORWARD,Suzuki,Jimny,2023,38604,1300,Petrol,Automatic,Wagon,2140713,2026-06-03
+CarFromJapan,Suzuki,Jimny,2023,27304,1300,Diesel,Manual,SUV,2109681,2026-06-03
+CarFromJapan,Suzuki,Jimny,2023,28973,1300,Petrol,Manual,Sedan,2411259,2026-06-03
+CarFromJapan,Suzuki,Jimny,2024,19299,1300,Petrol,Manual,Wagon,1818067,2026-06-03
+BE FORWARD,Suzuki,Jimny,2024,18064,1300,Diesel,Automatic,SUV,2278444,2026-06-03
+SBT Japan,Suzuki,Jimny,2024,27828,1300,Petrol,CVT,Hatchback,1760797,2026-06-03
